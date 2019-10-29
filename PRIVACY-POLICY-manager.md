@@ -52,4 +52,4 @@ We use administrative, technical, and physical security measures to help protect
 
 If you have questions, comments about this Privacy Policy, please contact the developer via this [website](https://managerplus.com) or via [email](id.appstudioplus@gmail.com)
 
-This project is open to contributions. Feel free to open new issues that haven't been opened before and/or create Pull requests of your contributions on [github](https://github.com/one/Manager+).
+This project is open to contributions. Feel free to open new issues that haven't been opened before and/or create Pull requests of your contributions on [github](https://github.com/AppStudioPlus/ManagerPlus).
